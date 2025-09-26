@@ -1,0 +1,141 @@
+/* Container for the entire service details card */
+.service-details-card {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #f0fff4; /* light greenish background */
+  border-radius: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.service-details-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Service title */
+.service-title {
+  color: #27ae60;
+  font-size: 2rem;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Overview paragraph */
+.service-overview {
+  color: #2c3e50;
+  font-size: 1.1rem;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+/* Grid for service info */
+.service-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.service-info-grid div {
+  background: #ffffff;
+  padding: 12px 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  font-size: 0.95rem;
+}
+
+.service-info-grid .full-width {
+  grid-column: 1 / -1; /* span entire row */
+}
+
+/* Booking form */
+.service-details-form {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.service-details-form h3 {
+  text-align: center;
+  color: #27ae60;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Form inputs */
+.service-details-form input,
+.service-details-form select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccefd6; /* light green border */
+  outline: none;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.service-details-form input:focus,
+.service-details-form select:focus {
+  border-color: #27ae60;
+  box-shadow: 0 0 10px rgba(39, 174, 96, 0.3);
+}
+
+/* Booking button */
+.service-details-form button {
+  width: 100%;
+  background: linear-gradient(135deg, #2ecc71, #27ae60);
+  color: #fff;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.1rem;
+  font-weight: 500;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.service-details-form button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #27ae60, #1e8449);
+}
+
+/* Back button */
+.btn-back {
+  margin-top: 20px;
+  background: #b2f2bb; /* lighter green */
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.btn-back:hover {
+  transform: scale(1.05);
+  background: #27ae60;
+  color: #fff;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+  .service-details-card {
+    padding: 20px;
+  }
+
+  .service-info-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .service-details-form button,
+  .btn-back {
+    padding: 12px;
+  }
+}

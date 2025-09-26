@@ -1,0 +1,174 @@
+/* Wrapper */
+.emergency-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #333;
+}
+
+/* Titles */
+h1 {
+  text-align: center;
+  color: #2e7d32; /* Dark green */
+  margin-bottom: 8px;
+  font-size: 2.4rem;
+  font-weight: 700;
+}
+
+h2 {
+  margin: 30px 0 20px;
+  font-size: 1.6rem;
+  color: #444;
+  text-align: left;
+  border-left: 6px solid #2e7d32; /* Dark green */
+  padding-left: 12px;
+  font-weight: 600;
+}
+
+/* Subtitle */
+.emergency-wrapper > p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+  font-size: 1rem;
+}
+
+/* Search bar */
+.search-bar {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.search-bar input {
+  width: 90%;
+  max-width: 450px;
+  padding: 12px 16px;
+  border: 2px solid #2e7d32; /* Dark green */
+  border-radius: 50px;
+  outline: none;
+  font-size: 1rem;
+  transition: 0.3s;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.search-bar input:focus {
+  border-color: #1b5e20; /* Darker green */
+  box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+}
+
+/* Grid of cards */
+.cards {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  align-items: stretch;
+}
+
+/* Card */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+  transition: transform 0.25s, box-shadow 0.25s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card.critical {
+  border: 2px solid #2e7d32; /* Green */
+}
+
+/* Card Title */
+.card h3 {
+  margin-bottom: 10px;
+  color: #222;
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Card text */
+.card p {
+  margin: 6px 0;
+  color: #555;
+  line-height: 1.4;
+  font-size: 0.95rem;
+}
+
+/* Contact line */
+.contact-line {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 8px 0;
+  font-size: 0.95rem;
+  background: #fafafa;
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.contact-line a {
+  color: #2e7d32; /* Green */
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-line a:hover {
+  text-decoration: underline;
+}
+
+/* Buttons */
+.btn-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: linear-gradient(135deg, #66bb6a, #2e7d32); /* Green gradient */
+  color: #fff;
+  padding: 7px 14px;
+  border: none;
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.3s;
+  text-decoration: none;
+  box-shadow: 0 3px 8px rgba(46, 125, 50, 0.25);
+}
+
+.btn-action:hover {
+  background: linear-gradient(135deg, #2e7d32, #1b5e20);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(46, 125, 50, 0.4);
+}
+
+.btn-action:active {
+  transform: scale(0.96);
+  box-shadow: 0 2px 6px rgba(46, 125, 50, 0.4);
+}
+
+/* Actions inside card */
+.card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+/* No results */
+.cards p {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-size: 1rem;
+  color: #777;
+}

@@ -1,0 +1,215 @@
+.about-page {
+  padding: 30px;
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+  font-family: "Segoe UI", sans-serif;
+  color: #333;
+}
+
+/* Title & Subtitle */
+.about-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.about-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+/* Intro Section */
+.about-intro {
+  background: #f0f9f4;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+/* Mission & Vision */
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 50px 0;
+  flex-wrap: wrap;
+}
+
+.about-section.reverse {
+  flex-direction: row-reverse;
+}
+
+.about-text {
+  flex: 1;
+  padding: 20px;
+  text-align: left;
+}
+
+.about-text h2 {
+  color: #27ae60;
+  margin-bottom: 10px;
+  font-size: 1.6rem;
+}
+
+.about-text p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-text ul {
+  margin-top: 10px;
+  list-style: none;
+  padding: 0;
+}
+
+.about-text ul li {
+  font-size: 1rem;
+  margin: 5px 0;
+}
+
+.about-image {
+  flex: 1;
+  padding: 20px;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.about-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Team Section */
+.about-team {
+  margin: 50px 0;
+}
+
+.team-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.team-card img {
+  border-radius: 50%;
+  margin-bottom: 15px;
+  width: 100px;
+  height: 100px;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+}
+
+.team-card h3 {
+  margin: 5px 0;
+  font-size: 1.2rem;
+  color: #27ae60;
+}
+
+.team-card p {
+  color: #777;
+  font-size: 0.95rem;
+}
+
+/* Impact Section */
+.about-impact {
+  margin: 60px 0;
+}
+
+.impact-stats {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.impact-card {
+  background: linear-gradient(135deg, #27ae60, #1e8449);
+  padding: 25px;
+  border-radius: 12px;
+  width: 200px;
+  color: white;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+.impact-card:hover {
+  transform: translateY(-5px);
+}
+
+.impact-card h3 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+/* Help Section */
+.about-help {
+  margin: 50px 0;
+}
+
+.help-options {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.help-card {
+  background: #fff;
+  border: 2px solid #27ae60;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+  width: 200px;
+  text-align: center;
+}
+
+.help-card:hover {
+  background: #27ae60;
+  color: white;
+  transform: translateY(-5px);
+}
+
+/* Contact Section */
+.about-contact {
+  margin: 60px 0;
+}
+
+.contact-btn {
+  background-color: #27ae60;
+  color: white;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.contact-btn:hover {
+  background-color: #1e8449;
+  transform: scale(1.05);
+}
